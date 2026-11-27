@@ -22,4 +22,11 @@
 /** The dream vacation, one emoji. */
 const line: string = "🌋";
 
+// Round-2 revision (27 Nov 2026): the brief demands exactly one emoji,
+// so check that before printing instead of trusting the literal — a
+// guard the first version lacked.
+if ([...line].length !== 1) {
+  throw new Error("the entry must be exactly one emoji");
+}
+
 console.log(line);
